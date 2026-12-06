@@ -1,0 +1,17 @@
+{
+  "name": "MIDNIGHT",
+  "short_name": "MIDNIGHT",
+  "description": "A rainy 3D night racing game. Weave through traffic, chase near misses, survive until dawn.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#020308",
+  "theme_color": "#020308",
+  "categories": ["games"],
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
